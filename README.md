@@ -4,7 +4,7 @@ A complete, end-to-end Machine Learning web application that automatically class
 
 ## 🚀 Live Demonstration
 Access the fully deployed, interactive web application here: 
-👉 **[INSERT YOUR LIVE STREAMLIT LINK HERE]**
+👉 **[https://spam-mail-detector-ap.streamlit.app/]**
 
 ---
 
